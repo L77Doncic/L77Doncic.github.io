@@ -20,9 +20,6 @@
 - 现有轨迹预测框架多基于 LSTM 和 Transformer，难以兼顾特征利用与计算效率。本文提出以 Mamba 为核心的轨迹预测框架，通过特征分离与多尺度融合充分挖掘特征，并以 Mamba 替代 Transformer 实现线性复杂度的全序列建模，达成轻量、高效、高精度的时序预测。
 - **个人贡献：** 负责数据预处理与特征工程，完成全部对比实验与性能评估；搭建实验流程并实现结果可视化，对模型预测效果进行分析与验证。
 
-**Multi-task Driven ResNet-Transformer Framework for Wind Power Forecasting with Dynamic Mode Decomposition Correction**  
-*Liu, Y., Li, W., Ran, R., Wang, Y., Xu, T., & Tao, J. — ICIC 2025, pp. 458–467（CCF-C）*
-
 ### 项目
 
 **基于多源数据融合与动态误差校正的风力发电功率预测方法**  

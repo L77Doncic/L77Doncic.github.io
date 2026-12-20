@@ -20,9 +20,6 @@
 - Existing trajectory prediction frameworks are mostly based on LSTM and Transformer, making it difficult to balance feature utilization and computational efficiency. We propose a Mamba-centric framework that fully exploits features through feature separation and multi-scale fusion, and replaces Transformer with Mamba for linear-complexity full-sequence modeling, achieving lightweight, efficient, and accurate time-series prediction.
 - **Contribution:** Responsible for data preprocessing and feature engineering; completed all comparison experiments and performance evaluation; built the experiment pipeline and implemented result visualization; analyzed and validated model prediction performance.
 
-**Multi-task Driven ResNet-Transformer Framework for Wind Power Forecasting with Dynamic Mode Decomposition Correction**  
-*Liu, Y., Li, W., Ran, R., Wang, Y., Xu, T., & Tao, J. — ICIC 2025, pp. 458–467 (CCF-C)*
-
 ### Research Project
 
 **Multi-source Data Fusion and Dynamic Error Correction for Wind Power Forecasting**  
